@@ -1,7 +1,10 @@
+
+
 register_algorithms! {
     "astar"      => Astar     (algorithms::best_first::astar::Astar),
     "wastar"     => WAstar    (algorithms::best_first::wastar::WAstar),
     "round-robin-rectangle" => RoundRobinRectangle (algorithms::round_robin_rectangle::RoundRobinRectangle),
+    "rectangle-allowance" => RectangleAllowance (algorithms::rectangle_allowance::RectangleAllowance),
 }
 
 pub static DOMAINS: &[DomainEntry] = &[DomainEntry {

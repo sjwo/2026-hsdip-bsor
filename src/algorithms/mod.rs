@@ -5,6 +5,7 @@ use crate::base::pool::{NodeId, NodePool};
 use crate::base::registry::StateId;
 
 pub mod best_first;
+pub mod rectangle_allowance;
 pub mod round_robin_rectangle;
 
 pub trait Traceable {
@@ -38,6 +39,7 @@ where
 #[derive(Copy, Clone, VariantNames, EnumString)]
 #[strum(serialize_all = "kebab-case", ascii_case_insensitive)]
 pub enum DuplicateHandlingPolicy {
+
     Drop,
 
     Reopen,
